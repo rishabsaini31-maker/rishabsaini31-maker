@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Rishab Saini
 
-**Full Stack Developer | &#x20;**&#x41;ll Modern stacks  Building SaaS & AI-Powered Applications 🚀
+**Full Stack Developer | &#x20;**&#x41;ll Modern stacks | Building SaaS & AI-Powered Applications 🚀
 
 ---
 
